@@ -137,10 +137,10 @@ section {
   padding: 20px 0;
 }
 
-.logo {
+/* .logo {
   width: 100px;
   height: 50px;
-}
+} */
 
 .logo img {
   width: 100%;
@@ -251,8 +251,12 @@ section {
 }*/
 
 .hero-content {
-  top: 40%;
+  top: 45%;
+  display: flex;
+  flex-direction: column;
   text-align: center;
+  justify-content: center;
+  align-items: center;
   padding: 0 10px;
   position: absolute;
 }
@@ -268,6 +272,8 @@ section {
 
 .hero-buttons {
   margin-top: 30px;
+  display: flex;
+  justify-content: center;
 }
 
 .btn-primary {
@@ -278,17 +284,6 @@ section {
   text-decoration: none;
   font-weight: 500;
   margin-right: 10px;
-  animation: bounce 3s linear infinite;
-}
-
-@keyframes bounce {
-  50% {
-    transform: translateY(-20px);
-  }
-  
-  100% {
-    transform: translateY(20px);
-  }
 }
 
 .btn-secondary {
@@ -453,25 +448,22 @@ section {
 }
 
 /* TEAM */
-.team .header {
-  padding-bottom: 50px;
+.team {
+ padding-bottom: 50px; 
+  
 }
 
 .team-card {
-  display: flex;
+  display: flex; 
+  text-align: center;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-.avatar {
-  width: 300px;
-  height: 250px;
-  border-radius: 12px;
-  overflow: hidden;
-  margin: auto;
-  margin-bottom: 10px;
-}
+/* .avatar {
+  
+} */
 
 .avatar img {
   width: 100%;
@@ -479,8 +471,6 @@ section {
 }
 
 .team-card p {
-  margin-top: 0;
-  padding-top: 0;
   text-align: left;
 }
 
@@ -725,9 +715,25 @@ section {
     grid-template-columns: repeat(3, 1fr);
     justify-content: center;
   }
+
+  .team {
+    padding: 0;
+    margin: 0;
+  }
+
+  .team-card {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-around;
+  }
 }
 
 @media (max-width: 768px) {
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
   .menu-icon {
     display: flex;
   }
@@ -820,16 +826,10 @@ section {
     margin: auto;
   }
 
-  .avatar {
-    width: 600px;
-    height: 550px;
-    justify-content: center;
-  }
-
-  .team-card {
+  /* .team-card { 
     flex-direction: row-reverse;
     gap: 50px;
     justify-content: space-around;
     align-items: center;
-  }
+  }*/
 }
